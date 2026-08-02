@@ -4,9 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Pascaline Chielo | Frontend Developer Portfolio</title>
+  <title>Pascaline Chielo | AI & Frontend Developer Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./css/styles.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 </head>
 
@@ -19,16 +23,17 @@
 
   <!-- Profile image (header) -->
   <div class="logo">
-    <img src="./images/profile.jpg" alt="Profile Photo">
+    <img src="./images/photo.jpg" alt="Profile Photo">
   </div>
 
   <!-- Navigation menu -->
   <nav>
-    <a href="#home" class="nav-link">Home</a>
-    <a href="#about" class="nav-link">About</a>
-    <a href="#projects" class="nav-link">Projects</a>
-    <a href="#cv" class="nav-link">CV</a>
-    <a href="#contact" class="nav-link">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -37,23 +42,51 @@
 ============================ -->
 <section class="hero" id="home">
 
-  <!-- Profile image (hero) -->
-  <img src="./images/profile.jpg" alt="Profile Photo">
+    <div class="hero-content">
 
-  <h1>Hi, I'm Pascaline Chielo</h1>
+        <div class="hero-left">
 
-  <p>
-    Front-End Developer passionate about building clean, responsive and user-friendly web applications using modern web technologies.
-  </p>
+            <p class="hero-tag">
+                👋 Welcome to My Portfolio
+            </p>
 
-  <!-- CV Download Button -->
-  <a href="./documents/pascaline chielo-resume.pdf" class="btn" download>
-    Download ATS Resume
-  </a>
+            <h1>
+                Building Intelligent <br>
+                Digital Experiences
+            </h1>
 
-  <a href="#projects" class="btn">
-    View My Projects
-  </a>
+            <h3>
+                Hi, I'm <span>Pascaline Chielo</span>
+            </h3>
+
+            <p class="hero-text">
+                I am an AI Enthusiast, Frontend Developer and Prompt Engineer who enjoys building responsive websites and AI-powered digital solutions that are modern, accessible and user-friendly.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="./Pascaline Chielo resume.pdf"
+                   class="btn"
+                   download>
+                    Download Resume
+                </a>
+
+                <a href="#projects"
+                   class="btn secondary-btn">
+                    View Projects
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="./images/photo.jpg" alt="Pascaline Chielo">
+
+        </div>
+
+    </div>
 
 </section>
 
@@ -61,12 +94,131 @@
      ABOUT SECTION
 ============================ -->
 <section id="about">
-  <h2>About Me</h2>
-  <p>
-    I am a Junior Front-End Developer with a background in Economics.
-    I specialize in building responsive web applications using HTML, CSS, JavaScript, and Tailwind CSS.
-    I enjoy transforming ideas into functional and visually appealing digital products.
-  </p>
+
+    <div class="section-title">
+        <h2>About Me</h2>
+        <p>Who I am and what I do</p>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-image">
+
+            <img src="./images/my photo.jpeg" alt="Pascaline Chielo">
+
+        </div>
+
+        <div class="about-content">
+
+            <h3>
+                Passionate About Building Modern Digital Solutions
+            </h3>
+
+            <p>
+                I am a Junior Frontend Developer and AI Enthusiast with a background in Economics. I enjoy creating responsive websites, AI-assisted applications, and digital experiences that are clean, functional, and user-friendly.
+            </p>
+
+            <p>
+                My portfolio reflects my passion for frontend development, prompt engineering, AI content creation, and continuous learning. I love transforming ideas into practical digital products that solve real-world problems.
+            </p>
+
+            <div class="about-info">
+
+                <div class="info-card">
+
+                    <h4>Experience</h4>
+
+                    <p>Frontend Development</p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h4>Specialization</h4>
+
+                    <p>AI & Prompt Engineering</p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h4>Projects</h4>
+
+                    <p>Portfolio • AI • Web Apps</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===========================
+     SKILLS SECTION
+============================ -->
+<section id="skills">
+
+    <div class="section-title">
+        <h2>Technical Skills</h2>
+        <p>Technologies and tools I use</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Semantic and accessible web structure.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Responsive layouts, animations and UI styling.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Interactive and dynamic web applications.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-git-alt"></i>
+            <h3>Git & GitHub</h3>
+            <p>Version control and collaborative development.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Responsive Design</h3>
+            <p>Mobile-first and cross-device experiences.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-robot"></i>
+            <h3>Prompt Engineering</h3>
+            <p>Designing effective prompts for AI systems.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>AI Tools</h3>
+            <p>ChatGPT, Canva, Microsoft Word and more.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>VS Code</h3>
+            <p>Modern development environment for coding.</p>
+        </div>
+
+    </div>
+
 </section>
 
 <!-- ===========================
@@ -79,41 +231,184 @@
 
     <!-- Project 1 -->
     <div class="card">
-      <h3>Personal Portfolio Website</h3>
+      <div class="project-image">
+
+        <img src="./images/mamaputonline_image.png" alt="Mama-put-online website">
+        <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+
+      </div>
+
+      <h3>🍲 Mama Put Online</h3>
       <p>
-        <strong>Problem:</strong> Needed a professional space to showcase my skills and projects.<br><br>
-
-        <strong>Approach:</strong> Designed a responsive layout, built with HTML, CSS, and JavaScript, focusing on mobile-first design principles.<br><br>
-
-        <strong>Result:</strong> A clean, interactive portfolio accessible across all devices.
+        A responsive restaurant website designed to promote a local food business. The website features a menu, food categories, contact information, and an engaging layout that enhances the customer experience.
       </p>
+
+      <p><strong>Tools Used:</strong> HTML5, CSS3, VS Code,Github ,Flow AI</p>
+
+      <a href="./assets/videos/Mama_Put_Online_project_presentation.mp4"
+   class="btn"
+   target="_blank"
+   rel="noopener noreferrer">
+   🎥 Watch Video
+</a>
+
+<a href="https://github.com/pascalinechielo-ui/Mama-Put-Online"
+   class="btn"
+   target="_blank"
+   rel="noopener noreferrer">
+   💻 GitHub
+</a>
+
     </div>
 
     <!-- Project 2 -->
-    <div class="card">
-      <h3>To-Do List App</h3>
+     <div class="card">
+      <div class="project-image">
+
+        <img src="./images/_ebook-cover-image.png" alt="E-book Assignment">
+        <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+      </div>
+
+       <div class="project-content">
+         <h3>📘 E-book Assignment</h3>
       <p>
-        <strong>Problem:</strong> Users needed a simple task management tool.<br><br>
-
-        <strong>Approach:</strong> Built with JavaScript and local storage to save tasks persistently.<br><br>
-
-        <strong>Result:</strong> Improved productivity with a simple UI.
+       AI-generated e-book created through prompt engineering and published on Selar as part of an academic assignment. The project demonstrates AI-assisted writing, editing, formatting, and digital publishing skills.
       </p>
+
+    <p><strong>Tools Used:</strong> ChatGPT, Microsoft Word, Canva, selar,Flow AI</p>
+
+   <a href="./assets/videos/E-book_project_presentation.mp4"
+   class="btn"
+   target="_blank"
+   rel="noopener noreferrer">
+   🎥 Watch Video
+   </a>
+
+    <a href="https://selar.com/60i9348i7n"
+   class="btn"
+   target="_blank"
+   rel="noopener noreferrer">
+   💻 GitHub
+    </a>
+
+      </div>
+
+     </div>
+
+
+  <!-- ===========================
+     PROJECT 3 - PODCAST
+============================ -->
+<div class="card">
+
+    <div class="project-image">
+
+        <img src="./images/Podcast-image.jpg" alt="AI Podcast Project">
+
+        <div class="play-icon">
+            <i class="fa-solid fa-play"></i>
+        </div>
+
     </div>
 
-    <!-- Project 3 -->
-    <div class="card">
-      <h3>Weather App</h3>
-      <p>
-        <strong>Problem:</strong> Needed real-time weather updates.<br><br>
+    <h3>🎙️ AI Podcast Project</h3>
 
-        <strong>Approach:</strong> Integrated OpenWeatherMap API to fetch live weather data.<br><br>
+    <p>
+        An AI-assisted podcast project created as part of my academic portfolio. The podcast was planned using prompt engineering, scripted with ChatGPT, and presented as a professional audio program demonstrating communication, research, and AI-assisted content creation.
+    </p>
 
-        <strong>Result:</strong> Users can check weather conditions instantly.
-      </p>
+    <p><strong>Tools Used:</strong> ChatGPT, Microsoft Word, Github,Flow AI</p>
+
+    <a href="./assets/videos/Podcast_project_Jollof_Rice_Debate.mp4" class="btn">
+        🎥 Watch Video
+    </a>
+
+
+    <a href="https://github.com/pascalinechielo-ui/podcast-project"
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+       💻 GitHub
+    </a>
+
+</div>
+
+
+<!-- ===========================
+     PROJECT 4 - BLOG
+============================ -->
+
+<div class="card">
+
+    <div class="project-image">
+
+        <img src="./images/blog_image.jpg" alt="AI Blog Project">
+
+        <div class="play-icon">
+            <i class="fa-solid fa-play"></i>
+        </div>
+
     </div>
 
-  </div>
+    <h3>📝 AI Blog Project</h3>
+
+    <p>
+        A responsive AI-assisted blog created using HTML and CSS. The project showcases structured content, clean layouts, responsive web design, and AI-supported writing techniques suitable for modern blogging platforms.
+    </p>
+
+    <p><strong>Tools Used:</strong> HTML5, CSS3, ChatGPT, VS Code, GitHub,Flow AI</p>
+
+    <a href="./assets/videos/Blog_Project_Presentation.mp4" class="btn">
+        🎥 Watch Video
+    </a>
+
+    <a href="https://github.com/pascalinechielo-ui/Blogging-Project"
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+       💻 GitHub
+    </a>
+
+</div>
+
+
+<!-- ===========================
+     PROJECT 5 - SENTIMENT ANALYSIS
+============================ -->
+
+<div class="card">
+
+    <div class="project-image">
+
+        <img src="./images/sentiment_analysis_image.jpg" alt="Sentiment Analysis Project">
+
+        <div class="play-icon">
+            <i class="fa-solid fa-play"></i>
+        </div>
+
+    </div>
+
+    <h3>📊 Sentiment Analysis Project</h3>
+
+    <p>
+        A sentiment analysis project that evaluates customer feedback using AI techniques. The project analyzes customer opinions, classifies sentiments into positive, negative, and neutral categories, and presents insights using structured visualizations and reports.
+    </p>
+
+    <p><strong>Tools Used:</strong> ChatGPT, Microsoft Word, HTML5, CSS3, GitHub ,Flow AI</p>
+
+    <a href="./assets/videos/AI_project_sentiment_analysis.mp4" class="btn">
+        🎥 Watch Video
+    </a>
+
+    <a href="https://github.com/pascalinechielo-ui/sentiment-analysis-project"
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+       💻 GitHub
+    </a>
+
+</div>
+
 </section>
 
 <!-- ===========================
@@ -123,26 +418,120 @@
   <h2>Curriculum Vitae</h2>
   <p>Download my ATS-optimized resume below:</p>
 
-  <a href="./pascaline-resume-pdf/" class="btn" download>
+  <a href="./Pascaline Chielo resume.pdf" class="btn" download>
     Download CV
   </a>
 </section>
 
 <!-- ===========================
      CONTACT SECTION
-============================ -->
+=========================== -->
 <section id="contact">
-  <h2>Contact Me</h2>
-  <p>Email: pascalinechielo@gmail.com</p>
-  <p>Phone: 0813 998 5933</p>
-  <p>Location: Enugu State, Nigeria</p>
-</section>
+
+    <div class="section-title">
+        <h2>Let's Work Together</h2>
+        <p>Have a project, internship, or collaboration in mind? I'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>pascalinechielo@gmail.com</p>
+                </div>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <div>
+                    <h3>Phone</h3>
+                    <p>+234 813 998 5933</p>
+                </div>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+                    <h3>Location</h3>
+                    <p>Enugu State, Nigeria</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>Ready to Connect?</h3>
+
+            <p>
+                I'm open to internships, freelance projects, collaborations, and frontend development opportunities. Feel free to get in touch.
+            </p>
+
+            <a href="mailto:pascalinechielo@gmail.com" class="btn">
+                📧 Send an Email
+            </a>
+
+        </div>
+
+    </div>
+
+</section>>
 
 <!-- ===========================
      FOOTER
-============================ -->
+=========================== -->
+
 <footer>
-  © 2026 Pascaline Chielo | Front-End Developer Portfolio
+
+    <div class="footer-content">
+
+        <h2>Pascaline Chielo</h2>
+
+        <p>
+            AI Enthusiast • Frontend Developer • Prompt Engineer
+        </p>
+
+        <div class="social-links">
+
+            <a href="mailto:pascalinechielo@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+            <a href="https://github.com/pascalinechielo-ui"
+               target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/pascaline-chielo-3952b53aa/"
+               target="_blank">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+
+            © 2026 Pascaline Chielo. All Rights Reserved.
+
+        </p>
+
+    </div>
+
 </footer>
 
 </body>
